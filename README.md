@@ -2,4 +2,7 @@
 
 Program liczy słowa rozdzielone białymi znakami.
 
-Przykłady do uzupełnienia.
+\- "Czujesz" → 1 słowo
+
+\- "" → pusty napis
+
